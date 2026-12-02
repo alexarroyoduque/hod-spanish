@@ -20,11 +20,20 @@ File/ROM CRC32: 88C1B562
 ### Compatibilidad
 Para agregar tildes y caracteres del español ha sido necesario alterar la fuente gráfica del juego y eso choca con los parches visuales.
 
+### hod-spanish + Recolor by JonataGuitar and sorrow
+1. Aplicar el parche [Visual Improvement](https://www.romhacking.net/hacks/9086)
+2. Aplicar el [parche hod-spanish-compatibility-recolor1.0.ips](./hod-spanish-compatibility-recolor1.0.ips) al resultado anterior
+
+Si se desea combinar con **REharmonized** el orden de aplicación de parches sería:
+1. [REharmonized](https://www.romhacking.net/hacks/9975)
+2. [Recolor by JonataGuitar and sorrow](https://www.romhacking.net/hacks/7086)
+3. [hod-spanish-compatibility-recolor1.0.ips](./hod-spanish-compatibility-recolor1.0.ip)
+
 ### hod-spanish + Visual Improvement (Pemburu Vampir)
 1. Aplicar el parche [Visual Improvement](https://www.romhacking.net/hacks/9086)
 2. Aplicar el [parche hod-spanish-compatibility-visual-improvement1.2.9.ips](./hod-spanish-compatibility-visual-improvement1.2.9.ips) al resultado anterior
 
-Si se desea combinar con REharmonized el orden de aplicación de parches sería:
+Si se desea combinar con **REharmonized** el orden de aplicación de parches sería:
 1. [REharmonized](https://www.romhacking.net/hacks/9975)
 2. [Visual Improvement](https://www.romhacking.net/hacks/9086)
 3. [hod-spanish-compatibility-visual-improvement1.2.9.ips](./hod-spanish-compatibility-visual-improvement1.2.9.ips)
@@ -32,6 +41,15 @@ Si se desea combinar con REharmonized el orden de aplicación de parches sería:
 ### hod-spanish + REharmonized sin arreglo visual
 1. [REharmonized](https://www.romhacking.net/hacks/9975)
 2. [hod-spanish.ips](./hod-spanish-compatibility-visual-improvement1.2.9.ips)
+
+### hod-spanish + REharmonized + arreglo visual + parches de suerte luckyJuste
+En el juego original la suerte no tiene efecto en la tasa de caída de objetos ni críticos. luckyJuste lo soluciona haciendo que los objetos que suman suerte tengan relevancia.
+1. [REharmonized](https://www.romhacking.net/hacks/9975)
+2. [luckyJuste-drop](https://www.romhacking.net/hacks/10165)
+3. [luckyJuste-critical](https://www.romhacking.net/hacks/10165)
+4. Parche visual (elegir entre *Recolor* o *Visual Improvement*)
+5. Parche de traducción y compatibilidad (según el parche visual *hod-spanish-compatibility-(recolor/visual-improvement)*
+
 
 
 ## Decisiones creativas
