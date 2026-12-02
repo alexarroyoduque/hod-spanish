@@ -79,6 +79,11 @@ Si se desea combinar con REharmonized el orden de aplicación de parches sería:
       - Generar una `ROM USA + Visual Improvement + spanish chars`
       - Inyectar los textos traducidos con DSVania a la ROM del paso anterior
       - Generar el parche con `ROM USA + Visual Improvement` y la `ROM USA + Visual Improvement + spanish chars` traducida
+    - Para generar el parche de compatibilidad con Recolor JonataGuitar and Sorrow:
+      - Sustituir el archivo `text.rb`de DSVania por el de este proyecto
+      - Generar una `ROM USA + Recolor JonataGuitar + spanish chars`
+      - Inyectar los textos traducidos con DSVania a la ROM del paso anterior
+      - Generar el parche con `ROM USA + Recolor JonataGuitar` y la `ROM USA + Recolor JonataGuitar + spanish chars` traducida
 
 ## Credits
 - AlexArroyoDuque

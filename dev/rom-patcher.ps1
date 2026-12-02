@@ -12,13 +12,16 @@ $RomOriginal        = ".\rom-harmony-usa.gba"
 
 $RomTranslated       = "C:\built_rom_hod.gba"    # from DSVania build
 $PatchVisual        = ".\visual1.2.9.ips"       # download Visual Improvement (Pemburu Vampir)
+$PatchRecolorJonataGuitar    = ".\recolor-jonata-guitar1.0.ips"       # download Recolor by JonataGuitar and sorrow
 $PatchSpanishChars  = ".\hod-spanish-chars.ips" # from dev folder
 
 # RESULTS
 $PatchSpanish           = ".\hod-spanish.ips" # Need $RomOriginal and $RomTranslated 
 
-$RomVisual              = ".\rom-harmony-usa-visual.gba"
-$RomVisualSpanishChars  = ".\rom-harmony-usa-visual-spanish-chars.gba"
+$RomVisual               = ".\rom-harmony-usa-visual.gba"
+$RomRecolorJonataGuitar  = ".\rom-harmony-usa-recolor-jonata-guitar.gba"
+$RomVisualSpanishChars   = ".\rom-harmony-usa-visual-spanish-chars.gba"
+$RomRecolorJonataGuitarSpanishChars  = ".\rom-harmony-usa-recolor-jonata-guitar-spanish-chars.gba"
 
 # ============================================================
 # WAIT-FILE FUNCTION
@@ -50,7 +53,9 @@ function Wait-File($FilePath) {
 
 Remove-Item $PatchSpanish       -Force -ErrorAction SilentlyContinue
 Remove-Item $RomVisual              -Force -ErrorAction SilentlyContinue
+Remove-Item $RomRecolorJonataGuitar  -Force -ErrorAction SilentlyContinue
 Remove-Item $RomVisualSpanishChars  -Force -ErrorAction SilentlyContinue
+Remove-Item $RomRecolorJonataGuitarSpanishChars  -Force -ErrorAction SilentlyContinue
 
 try {
 
@@ -88,6 +93,22 @@ try {
 
 
     Write-Host "========================================"
+    Write-Host "APPLYING Recolor JonataGuitar to Original ROM"
+    Write-Host "========================================"
+    Write-Host ""
+
+    .\flips.exe --apply `
+        "$PatchRecolorJonataGuitar" `
+        "$RomOriginal" `
+        "$RomRecolorJonataGuitar"
+
+    Wait-File $RomRecolorJonataGuitar
+
+    Write-Host "OK: Original ROM + Recolor JonataGuitar"
+    Write-Host ""
+
+
+    Write-Host "========================================"
     Write-Host "Applying spanish-chars to Visual ROM"
     Write-Host "========================================"
     Write-Host ""
@@ -100,6 +121,21 @@ try {
     Wait-File $RomVisualSpanishChars
 
     Write-Host "OK: ROM + Visual + Spanish chars"
+    Write-Host ""
+
+    Write-Host "========================================"
+    Write-Host "Applying spanish-chars to Recolor JonataGuitar ROM"
+    Write-Host "========================================"
+    Write-Host ""
+
+    .\flips.exe --apply `
+        "$PatchSpanishChars" `
+        "$RomRecolorJonataGuitar" `
+        "$RomRecolorJonataGuitarSpanishChars"
+
+    Wait-File $RomRecolorJonataGuitarSpanishChars
+
+    Write-Host "OK: ROM + Recolor JonataGuitar + Spanish chars"
     Write-Host ""
 
 
@@ -121,6 +157,13 @@ try {
     Write-Host "2. Inject translated texts and build"
     Write-Host "3. Generate patch with rom-usa-visual and the build"
     Write-Host $RomVisualSpanishChars
+    Write-Host ""
+
+    Write-Host "To generate the Recolor JonataGuitar compatibility patch:"
+    Write-Host "1. Open with DSVania: rom-harmony-usa-recolor-jonata-guitar-spanish-chars.gba"
+    Write-Host "2. Inject translated texts and build"
+    Write-Host "3. Generate patch with rom-usa-recolor-jonata-guitar and the build"
+    Write-Host $RomRecolorJonataGuitarSpanishChars
     Write-Host ""
 
 }
