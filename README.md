@@ -21,7 +21,7 @@ File/ROM CRC32: 88C1B562
 Para agregar tildes y caracteres del español ha sido necesario alterar la fuente gráfica del juego y eso choca con los parches visuales.
 
 ### hod-spanish + Recolor by JonataGuitar and sorrow
-1. Aplicar el parche [Visual Improvement](https://www.romhacking.net/hacks/9086)
+1. Aplicar el parche [Recolor by JonataGuitar and sorrow](https://www.romhacking.net/hacks/7086)
 2. Aplicar el [parche hod-spanish-compatibility-recolor1.0.ips](./hod-spanish-compatibility-recolor1.0.ips) al resultado anterior
 
 Si se desea combinar con **REharmonized** el orden de aplicación de parches sería:
@@ -49,7 +49,6 @@ En el juego original la suerte no tiene efecto en la tasa de caída de objetos n
 3. [luckyJuste-critical](https://www.romhacking.net/hacks/10165)
 4. Parche visual (elegir entre *Recolor* o *Visual Improvement*)
 5. Parche de traducción y compatibilidad (según el parche visual *hod-spanish-compatibility-[recolor/visual-improvement]*)
-
 
 
 ## Decisiones creativas
@@ -93,7 +92,7 @@ En el juego original la suerte no tiene efecto en la tasa de caída de objetos n
     - Incluye el .ips para agregar tildes a la ROM original
     - Script `rom-patcher.ps1`para generar ayudar en la generación del parche con múltiples combinaciones
     - Para generar el parche de compatibilidad con Visual Improvement:
-      - Sustituir el archivo `text.rb`de DSVania por el de este proyecto
+      - Sustituir el archivo `dsvlib/text.rb`de DSVania por el de este proyecto
       - Generar una `ROM USA + Visual Improvement + spanish chars`
       - Inyectar los textos traducidos con DSVania a la ROM del paso anterior
       - Generar el parche con `ROM USA + Visual Improvement` y la `ROM USA + Visual Improvement + spanish chars` traducida
