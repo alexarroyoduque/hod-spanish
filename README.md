@@ -48,7 +48,7 @@ En el juego original la suerte no tiene efecto en la tasa de caída de objetos n
 2. [luckyJuste-drop](https://www.romhacking.net/hacks/10165)
 3. [luckyJuste-critical](https://www.romhacking.net/hacks/10165)
 4. Parche visual (elegir entre *Recolor* o *Visual Improvement*)
-5. Parche de traducción y compatibilidad (según el parche visual *hod-spanish-compatibility-(recolor/visual-improvement)*
+5. Parche de traducción y compatibilidad (según el parche visual *hod-spanish-compatibility-[recolor/visual-improvement]*)
 
 
 
